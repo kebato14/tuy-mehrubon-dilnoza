@@ -1,10 +1,12 @@
 # Собирает ролик 1080×1920: сцены (фото + наезд + текст), озвучка, музыка.
-import subprocess, wave, os
+import subprocess, wave, os, sys
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build')
+VD = sys.argv[1] if len(sys.argv) > 1 else 'v'
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'tuy-mehrubon-dilnoza-davatnoma.mp4'
 FPS, XF, PAD = 30, 0.7, 1.0
 def dur(p):
     with wave.open(p) as w: return w.getnframes() / w.getframerate()
-V = [dur(f'{B}/v/v{i}.wav') for i in range(1, 8)]
+V = [dur(f'{B}/{VD}/v{i}.wav') for i in range(1, 8)]
 L = [V[i] + PAD + (1.2 if i == 0 else 0) + (3.0 if i == 6 else 0) for i in range(7)]
 L = [max(l, 3.2) for l in L]
 starts = []; t = 0
@@ -29,7 +31,7 @@ fc += f"{last}fade=in:st=0:d=0.8,fade=out:st={total - 1.2:.3f}:d=1.2[v];"
 # звук: голос по сценам + музыка
 ai = len(inp) // 2
 inp += ['-i', os.path.join(B, '..', '..', 'public', 'audio', 'dutar.m4a')]
-for i in range(7): inp += ['-i', f'{B}/v/v{i + 1}.wav']
+for i in range(7): inp += ['-i', f'{B}/{VD}/v{i + 1}.wav']
 vo = []
 for i in range(7):
     d = int((starts[i] + 0.45 + (1.2 if i == 0 else 0)) * 1000)
@@ -37,7 +39,7 @@ for i in range(7):
 fc += f"{''.join(vo)}amix=inputs=7:normalize=0,pan=stereo|c0=c0|c1=c0[voice];"
 fc += f"[{ai}]atrim=0:{total:.3f},volume=0.16,afade=in:d=1.5,afade=out:st={total - 2.5:.3f}:d=2.5[mus];"
 fc += "[voice][mus]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]"
-out = os.path.join(B, '..', 'tuy-mehrubon-dilnoza-davatnoma.mp4')
+out = os.path.join(B, '..', OUT)
 run(['ffmpeg', '-y', *inp, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',
      '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-t', f'{total:.3f}', out])
 print('ok', round(total, 1), 's', out)

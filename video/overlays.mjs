@@ -69,8 +69,7 @@ const S = [
    <div class="box"><div class="p" style="font-size:66px">Бо ҳузури хеш<br>шодии ин рӯзи фараҳбахшро<br>бо мо шарик бошед</div></div>`,
   // 7
   `<div class="shade"></div><div class="frame"></div>
-   <div class="box"><div class="p">Бо эҳтиром,</div><div class="h g" style="font-size:84px;margin-top:10px">оилаҳои Алиакбаровҳо<br>ва Ҳикматовҳо</div><div class="rule">${rule}</div>
-   <div class="pill">kebato14.github.io/tuy-mehrubon-dilnoza</div></div>`,
+   <div class="box"><div class="p">Бо эҳтиром,</div><div class="h g" style="font-size:84px;margin-top:10px">оилаҳои Алиакбаровҳо<br>ва Ҳикматовҳо</div><div class="rule">${rule}</div></div>`,
 ];
 
 S.forEach((body, i) => {
