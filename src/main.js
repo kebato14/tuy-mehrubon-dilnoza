@@ -110,9 +110,15 @@ function setMusicUI() {
   b.classList.toggle('is-on', playing);
   b.querySelector('.music__label').textContent = playing ? L.musicOn : L.musicOff;
 }
+let fadeId = 0;
 function fade(to, ms, done) {
-  const from = audio.volume, t0 = performance.now();
-  const step = (t) => { const k = Math.min(1, (t - t0) / ms); audio.volume = from + (to - from) * k; k < 1 ? requestAnimationFrame(step) : done && done(); };
+  const id = ++fadeId, from = audio.volume, t0 = performance.now();
+  const step = (t) => {
+    if (id !== fadeId) return; // новая плавность отменяет старую
+    const k = Math.min(1, (t - t0) / ms);
+    audio.volume = Math.min(1, Math.max(0, from + (to - from) * k));
+    k < 1 ? requestAnimationFrame(step) : done && done();
+  };
   requestAnimationFrame(step);
 }
 function playMusic() {
