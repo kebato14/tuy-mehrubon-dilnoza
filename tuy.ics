@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tuy//invite//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tuy-mehrubon-dilnoza-20261219@kebato14.github.io
+DTSTAMP:20261215T000000Z
+DTSTART:20261219T130000Z
+DTEND:20261219T180000Z
+SUMMARY:Тӯйи арӯсӣ — Мехрубон ва Дилноза
+DESCRIPTION:Оилаҳои Алиакбаровҳо ва Ҳикматовҳо Шуморо ба тӯйи арӯсӣ даъват менамоянд. Оғоз соати 18:00.
+LOCATION:Тарабхонаи «Кристалл»\, ш. Душанбе\, кӯчаи Абдулаҳад Қаҳҳоров\, 76
+URL:https://kebato14.github.io/tuy-mehrubon-dilnoza/
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Тӯйи арӯсӣ — Мехрубон ва Дилноза
+END:VALARM
+END:VEVENT
+END:VCALENDAR

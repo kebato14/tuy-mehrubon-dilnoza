@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tuy//invite//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tuy-mehrubon-dilnoza-20261219@kebato14.github.io
+DTSTAMP:20261215T000000Z
+DTSTART:20261219T130000Z
+DTEND:20261219T180000Z
+SUMMARY:Свадьба — Мехрубон и Дилноза
+DESCRIPTION:Семьи Алиакбаровых и Хикматовых приглашают на свадьбу. Начало в 18:00.
+LOCATION:Ресторан «Кристалл»\, г. Душанбе\, ул. Абдулахада Каххорова\, 76
+URL:https://kebato14.github.io/tuy-mehrubon-dilnoza/
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:Свадьба — Мехрубон и Дилноза
+END:VALARM
+END:VEVENT
+END:VCALENDAR
