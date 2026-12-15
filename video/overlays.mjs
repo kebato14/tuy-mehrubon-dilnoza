@@ -58,9 +58,9 @@ const S = [
      <div><div class="f">Соати 18:00</div></div>
      <div><div class="f">Тарабхонаи «Кристалл»</div></div>
    </div><div class="p" style="margin-top:26px">даъват менамоянд</div></div>`,
-  // 5
-  `<div class="shade"></div><div class="frame"></div>
-   <div class="box"><div class="k" style="margin-bottom:22px">Суроға</div>
+  // 5 — текст сверху, пара внизу кадра
+  `<div class="shade" style="background:linear-gradient(180deg,rgba(14,10,14,.9) 0%,rgba(14,10,14,.72) 34%,rgba(14,10,14,0) 56%)"></div><div class="frame"></div>
+   <div class="box" style="top:190px;bottom:auto"><div class="k" style="margin-bottom:22px">Суроға</div>
    <div class="f" style="font-size:64px">кӯчаи Абдулаҳад Қаҳҳоров, 76</div><div class="rule">${rule}</div>
    <div class="k" style="margin-bottom:22px">Нишонӣ</div>
    <div class="p">дар наздикии дарвозаи<br><b>«Колхоз России»</b></div></div>`,
