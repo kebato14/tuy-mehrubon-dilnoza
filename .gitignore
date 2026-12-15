@@ -3,3 +3,5 @@ dist
 .DS_Store
 rassylka/*.html
 rassylka/*.png
+video/build/
+video/*.mp4

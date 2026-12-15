@@ -43,8 +43,8 @@ html,body{margin:0;width:${w}px;height:${h}px;overflow:hidden;color:#f4ead9;
 </style>`;
 
 const T = {
-  tj: { k: 'Тӯйи арӯсӣ', and: 'ва', inv: 'Оилаҳои Алиакбаровҳо ва Ҳикматовҳо<br>Шуморо ба тӯйи арӯсӣ даъват менамоянд', date: '19 декабри 2026', dow: 'рӯзи шанбе', time: '18:00', tl: 'оғози тӯй', place: '«Кристалл»', pl: 'тарабхона, ш. Душанбе' },
-  ru: { k: 'Свадебное приглашение', and: 'и', inv: 'Семьи Алиакбаровых и Хикматовых<br>приглашают Вас на свадьбу', date: '19 декабря 2026', dow: 'суббота', time: '18:00', tl: 'начало', place: '«Кристалл»', pl: 'ресторан, г. Душанбе' },
+  tj: { g: 'Меҳрубон', k: 'Тӯйи арӯсӣ', and: 'ва', inv: 'Оилаҳои Алиакбаровҳо ва Ҳикматовҳо<br>Шуморо ба тӯйи арӯсӣ даъват менамоянд', date: '19 декабри 2026', dow: 'рӯзи шанбе', time: '18:00', tl: 'оғози тӯй', place: '«Кристалл»', pl: 'тарабхона, ш. Душанбе' },
+  ru: { g: 'Мехрубон', k: 'Свадебное приглашение', and: 'и', inv: 'Семьи Алиакбаровых и Хикматовых<br>приглашают Вас на свадьбу', date: '19 декабря 2026', dow: 'суббота', time: '18:00', tl: 'начало', place: '«Кристалл»', pl: 'ресторан, г. Душанбе' },
 };
 
 const og = (L) => `<!doctype html><html><head>${base(1200, 630)}<style>
@@ -61,7 +61,7 @@ const og = (L) => `<!doctype html><html><head>${base(1200, 630)}<style>
 </style></head><body><div class="pat"></div><div class="glow"></div>
 <div class="jas tl">${jasmine}</div><div class="jas br2">${jasmine}</div><div class="photo"><div></div></div>
 <div class="c"><div class="rings">${rings}</div><div class="k">${L.k}</div>
-<div class="names"><span>Мехрубон</span><span class="amp">${L.and}</span><span>Дилноза</span></div>
+<div class="names"><span>${L.g}</span><span class="amp">${L.and}</span><span>Дилноза</span></div>
 <div class="rule">${rule}</div>
 <div class="f">${L.date}<i>·</i>${L.time}<i>·</i>${L.place}</div>
 <div class="s">${L.dow} · ${L.pl}</div></div></body></html>`;
@@ -86,7 +86,7 @@ const banner = (L, url) => `<!doctype html><html><head>${base(1080, 1920)}<style
 </style></head><body><div class="pat"></div><div class="glow"></div><div class="arch"></div>
 <div class="jas tl">${jasmine}</div><div class="jas br2">${jasmine}</div>
 <div class="c"><div class="photo"><div></div></div><div class="rings">${rings}</div><div class="k">${L.k}</div>
-<div class="names">Мехрубон<span class="amp">${L.and}</span>Дилноза</div>
+<div class="names">${L.g}<span class="amp">${L.and}</span>Дилноза</div>
 <div class="rule">${rule}</div>
 <div class="dear">Меҳмонони гиромӣ!</div>
 <div class="inv">${L.inv}</div>
